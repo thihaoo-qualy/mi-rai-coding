@@ -37,8 +37,12 @@
 
                 <!-- right side -->
                 <div class="right-side">
-                    <img src="./assets/images/right-bg-img.png" alt="" class="u-only-pc right-bg-img">
-                    <img src="./assets/images/sp-right-bg.png" alt="" class="u-only-mobile right-bg-img">
+                    <!-- <img src="./assets/images/right-bg-img.png" alt="" class="u-only-pc right-bg-img">
+                    <img src="./assets/images/sp-right-bg.png" alt="" class="u-only-mobile right-bg-img"> -->
+                    <picture>
+                        <source media="(max-width:768px)" srcset="./assets/images/sp-right-bg.png">
+                        <img src="./assets/images/right-bg-img.png" alt="Main visual" class="right-bg-img">
+                    </picture>
                 </div>
 
             </div>
@@ -113,33 +117,37 @@
             </div>
 
             <!-- Slide Container -->
-            <div class="slides-container">
-                <div class="slide">
-                    <div class="s-i-n">
-                        <img src="/assets/images/slide-icon-1.png" alt="" class="slide-img">
-                        <p class="slide-no-p">01</p>
+            <div class="cards-container">
+                <div class="card">
+                    <div class="c-i-n">
+                        <img src="/assets/images/card-icon-1.png" alt="" class="card-img">
+                        <p class="card-no-p">01</p>
                     </div>
-                    <p class="slide-heading">Webサイト制作</p>
-                    <p class="slide-p">コーポレートサイトから採用サイトまで、<br>目的に合わせたサイトを設計・制作します。</p>
+                    <p class="card-heading">Webサイト制作</p>
+                    <p class="card-p">コーポレートサイトから採用サイトまで、<br>目的に合わせたサイトを設計・制作します。</p>
                 </div>
 
-                <div class="slide">
-                    <div class="s-i-n">
-                        <img src="/assets/images/slide-icon-2.png" alt="" class="slide-img">
-                        <p class="slide-no-p">02</p>
+                <div class="card">
+                    <div class="c-i-n">
+                        <img src="/assets/images/card-icon-2.png" alt="" class="card-img">
+                        <p class="card-no-p">02</p>
                     </div>
-                    <p class="slide-heading">UI / UX デザイン</p>
-                    <p class="slide-p">わかりやすく、使いやすい体験を大切に。、<br>ユーザー目線のデザインをご提案します。。</p>
+                    <p class="card-heading">UI / UX デザイン</p>
+                    <p class="card-p">わかりやすく、使いやすい体験を大切に。<br>ユーザー目線のデザインをご提案します。</p>
                 </div>
 
-                <div class="slide">
-                    <div class="s-i-n">
-                        <img src="/assets/images/slide-icon-3.png" alt="" class="slide-img">
-                        <p class="slide-no-p">03</p>
+                <div class="card">
+                    <div class="c-i-n">
+                        <img src="/assets/images/card-icon-3.png" alt="" class="card-img">
+                        <p class="card-no-p">03</p>
                     </div>
-                    <p class="slide-heading">運用・改善サポート</p>
-                    <p class="slide-p">公開して終わりではなく、<br>成果につながる改善を継続的に支援します。</p>
+                    <p class="card-heading">運用・改善サポート</p>
+                    <p class="card-p">公開して終わりではなく、<br>成果につながる改善を継続的に支援します。</p>
                 </div>
+
+
+
+
             </div>
         </div>
     </div>
@@ -151,7 +159,16 @@
     <div class="our-approach-section">
         <div class="cmn-container">
             <div class="our-approach-container">
-                
+
+                <!-- Heading Part-->
+                <p class="oa-heading">OUR APPROACH</p>
+                <div class="jph-date">
+                    <p class="oa-jpheading">大切にしている3つのこと</p>
+                    <p class="oa-r-date">01 / 03</p>
+                </div>
+
+                <!-- Slick Part-->
+                 
             </div>
         </div>
     </div>
