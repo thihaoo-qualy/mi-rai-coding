@@ -7,6 +7,8 @@
     <title>Mi Rai Coding</title>
 
     <!-- css links -->
+    <link rel="stylesheet" href="./assets/slick/slick.css">
+    <link rel="stylesheet" href="./assets/slick/slick-theme.css">
     <link rel="stylesheet" href="./assets/css/style.css">
     <link rel="stylesheet" href="./assets/css/import.css">
 
@@ -22,7 +24,7 @@
     <!-- ========================================
     Home Section
     ======================================== -->
-    <div class="home-section">
+    <section class="home-section">
         <div class="cmn-container">
             <div class="home-container">
 
@@ -47,13 +49,13 @@
 
             </div>
         </div>
-    </div>
+    </section>
 
 
     <!-- ========================================
     Bottom Bar Section
     ======================================== -->
-    <div class="btm-container">
+    <section class="btm-container">
         <div class="cmn-container">
             <!-- btm-bar pc view -->
             <div class="btm-bar-container pc-view">
@@ -70,13 +72,13 @@
                 <p class="btm-bar-p">Web</p>
             </div>
         </div>
-    </div>
+    </section>
 
 
     <!-- ========================================
     About Us Section
     ======================================== -->
-    <div class="about-us-section">
+    <section class="about-us-section">
         <div class="cmn-container">
             <div class="about-us-container">
                 <!-- left side -->
@@ -97,13 +99,13 @@
             <!-- horizonal btm line -->
             <hr class="a-line">
         </div>
-    </div>
+    </section>
 
 
     <!-- ========================================
     Our Service Section
     ======================================== -->
-    <div class="our-service-section">
+    <section class="our-service-section">
         <div class="cmn-container">
             <!-- about service container -->
             <div class="our-service-container">
@@ -118,6 +120,7 @@
 
             <!-- Slide Container -->
             <div class="cards-container">
+
                 <div class="card">
                     <div class="c-i-n">
                         <img src="/assets/images/card-icon-1.png" alt="" class="card-img">
@@ -145,18 +148,16 @@
                     <p class="card-p">公開して終わりではなく、<br>成果につながる改善を継続的に支援します。</p>
                 </div>
 
-
-
-
             </div>
+
         </div>
-    </div>
+    </section>
 
 
     <!-- ========================================
     Our Approach Section
     ======================================== -->
-    <div class="our-approach-section">
+    <section class="our-approach-section">
         <div class="cmn-container">
             <div class="our-approach-container">
 
@@ -168,12 +169,134 @@
                 </div>
 
                 <!-- Slick Part-->
-                 
+                <div class="approach-slider-frame">
+                    <div class="slick-bar-container">
+                        <div class="slick-bar">
+                            <div class="slick-card">
+                                <p class="slick-step">STEP 01</p>
+                                <div class="s-p-img">
+                                    <div class="slick-left">
+                                        <p class="slick-heading">ヒアリング</p>
+                                        <p class="slick-p">お客様の想いや課題を<br>丁寧に理解します。</p>
+                                    </div>
+
+                                    <div class="slick-img">
+                                        <img src="./assets/images/slide_icon_1.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="slick-bar">
+                            <div class="slick-card">
+                                <p class="slick-step">STEP 02</p>
+                                <div class="s-p-img">
+                                    <div>
+                                        <p class="slick-heading">デザイン</p>
+                                        <p class="slick-p">情報の伝わりやすさと<br>見た目の美しさを両立。</p>
+                                    </div>
+
+                                    <div class="slick-img">
+                                        <img src="./assets/images/slide_icon_1.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="slick-bar">
+                            <div class="slick-card">
+                                <p class="slick-step">STEP 03</p>
+                                <div class="s-p-img">
+                                    <div>
+                                        <p class="slick-heading">ヒアリング</p>
+                                        <p class="slick-p">お客様の想いや課題を<br>丁寧に理解します。</p>
+                                    </div>
+
+                                    <div class="slick-img">
+                                        <img src="./assets/images/slide_icon_3.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="approach-slider-arrows"></div>
+                    <p class="oa-r-date oa-r-date-mobile">01 / 03</p>
+                </div>
+
+                <div class="approach-slider-dots" role="group" aria-label="Choose an approach step">
+                    <button type="button" class="is-active" data-slide="0" aria-label="Show step 1"
+                        aria-pressed="true"></button>
+                    <button type="button" data-slide="1" aria-label="Show step 2" aria-pressed="false"></button>
+                    <button type="button" data-slide="2" aria-label="Show step 3" aria-pressed="false"></button>
+                </div>
             </div>
         </div>
-    </div>
+    </section>
 
 
+    <!-- ========================================
+    FAQ Section
+    ======================================== -->
+    <section class="faq-section">
+        <div class="cmn-container">
+            <div class="faq-container">
+                <p class="faq-heading">FAQ</p>
+                <p class="faq-jpheading">よくあるご質問</p>
+
+                <div class="accordion-container">
+                    <div class="accord-btn">
+                        <button class="accordion" aria-expanded="false">
+                            <span class="accordion-title">
+                                制作期間はどのくらい<br class="sp-br">かかりますか？
+                            </span>
+                            <span class="icon" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-p">
+                            <p>制作期間はどのくらいかかりますか？</p>
+                        </div>
+                    </div>
+
+                    <div class="accord-btn">
+                        <button class="accordion" aria-expanded="false">
+                            <span class="accordion-title">
+                                まだ具体的な内容が決まっていなくても<br class="sp-br">相談できますか？
+                            </span>
+                            <span class="icon" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-p">
+                            <p>制作期間はどのくらいかかりますか</p>
+                        </div>
+                    </div>
+
+                    <div class="accord-btn">
+                        <button class="accordion" aria-expanded="false">
+                            <span class="accordion-title">
+                                公開後の更新や運用も<br class="sp-br">お願いできますか？
+                            </span>
+                            <span class="icon" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                    <div class="panel">
+                        <div class="panel-p">
+                            <p>制作期間はどのくらいかかりますか？</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- slick script -->
+    <script src="./assets/js/jquery-4.0.0.min.js"></script>
+    <script src="./assets/js/jquery-4-slick-compat.js"></script>
+    <script src="./assets/slick/slick.min.js"></script>
+    <script src="./assets/js/script.js"></script>
 </body>
 
 </html>
